@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -355,6 +354,21 @@ function changeLanguage() {
     element.textContent = element.getAttribute("data-" + lang);
   });
 }
+</script>
+
+<!-- SUPABASE CONNECTION -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+const SUPABASE_URL = "https://supabase.com/dashboard";
+const SUPABASE_KEY = "sb_publishable_Erx_iX2pv9ryIwNxjDSjJA_h2p5THjF";
+
+const supabaseClient = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_KEY
+);
+
+console.log("SOLIDARITY HUB connecté à Supabase !");
 </script>
 
 </body>
