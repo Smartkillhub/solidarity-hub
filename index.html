@@ -1,0 +1,361 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SOLIDARITY HUB | International Solidarity Foundation</title>
+
+<meta name="description" content="SOLIDARITY HUB connects donors, verified beneficiaries and service providers worldwide.">
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #172b4d;
+  line-height: 1.6;
+}
+
+header {
+  background: #10264b;
+  color: white;
+  padding: 18px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.logo span {
+  color: #36d6a0;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+select {
+  padding: 9px;
+  border-radius: 7px;
+  border: none;
+}
+
+.hero {
+  background: linear-gradient(135deg, #10264b, #176b72);
+  color: white;
+  text-align: center;
+  padding: 85px 20px;
+}
+
+.hero h1 {
+  font-size: 38px;
+  max-width: 850px;
+  margin: auto auto 20px;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 18px;
+}
+
+.btn {
+  display: inline-block;
+  background: #36d6a0;
+  color: #10264b;
+  padding: 13px 24px;
+  margin: 25px 8px 0;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn-secondary {
+  background: white;
+}
+
+section {
+  padding: 65px 6%;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 29px;
+  margin-bottom: 15px;
+}
+
+.intro {
+  max-width: 750px;
+  margin: 0 auto 35px;
+  color: #53627a;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.card {
+  background: white;
+  padding: 28px 20px;
+  border-radius: 13px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.07);
+}
+
+.card .emoji {
+  font-size: 40px;
+}
+
+.card h3 {
+  margin: 12px 0;
+}
+
+.process {
+  background: #e8f1f5;
+}
+
+.notice {
+  background: #10264b;
+  color: white;
+  border-radius: 14px;
+  padding: 35px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+footer {
+  background: #10264b;
+  color: white;
+  padding: 35px 15px;
+  text-align: center;
+}
+
+footer p {
+  margin: 8px;
+  font-size: 14px;
+}
+
+@media(max-width:600px) {
+  header {
+    justify-content: center;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .hero h1 {
+    font-size: 29px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">SOLIDARITY <span>HUB</span></div>
+
+  <nav>
+    <a href="#home" data-fr="Accueil" data-en="Home" data-de="Startseite" data-ar="الرئيسية">Accueil</a>
+    <a href="#about" data-fr="À propos" data-en="About" data-de="Über uns" data-ar="من نحن">À propos</a>
+    <a href="#support" data-fr="Soutenir" data-en="Support" data-de="Unterstützen" data-ar="ادعم">Soutenir</a>
+    <a href="#contact" data-fr="Contact" data-en="Contact" data-de="Kontakt" data-ar="اتصل بنا">Contact</a>
+  </nav>
+
+  <select id="language" onchange="changeLanguage()">
+    <option value="fr">🇫🇷 Français</option>
+    <option value="en">🇬🇧 English</option>
+    <option value="de">🇩🇪 Deutsch</option>
+    <option value="ar">🇸🇦 العربية</option>
+  </select>
+</header>
+
+<main>
+
+<div class="hero" id="home">
+  <h1 data-fr="Ensemble, construisons un monde plus solidaire."
+      data-en="Together, let's build a more supportive world."
+      data-de="Gemeinsam bauen wir eine solidarischere Welt."
+      data-ar="معاً نبني عالماً أكثر تضامناً.">
+    Ensemble, construisons un monde plus solidaire.
+  </h1>
+
+  <p data-fr="Une plateforme internationale qui rapproche les donateurs, les bénéficiaires et les prestataires de services vérifiés."
+     data-en="An international platform connecting donors, beneficiaries and verified service providers."
+     data-de="Eine internationale Plattform, die Spender, Begünstigte und geprüfte Dienstleister verbindet."
+     data-ar="منصة دولية تربط بين المتبرعين والمستفيدين ومقدمي الخدمات المعتمدين.">
+    Une plateforme internationale qui rapproche les donateurs, les bénéficiaires et les prestataires de services vérifiés.
+  </p>
+
+  <a href="#support" class="btn"
+     data-fr="Devenir partenaire"
+     data-en="Become a partner"
+     data-de="Partner werden"
+     data-ar="كن شريكاً">Devenir partenaire</a>
+
+  <a href="#beneficiaries" class="btn btn-secondary"
+     data-fr="Demander de l'aide"
+     data-en="Request assistance"
+     data-de="Hilfe beantragen"
+     data-ar="اطلب المساعدة">Demander de l'aide</a>
+</div>
+
+<section id="about">
+  <h2 data-fr="Notre mission"
+      data-en="Our mission"
+      data-de="Unsere Mission"
+      data-ar="مهمتنا">Notre mission</h2>
+
+  <p class="intro"
+     data-fr="SOLIDARITY HUB est un projet de solidarité internationale visant à faciliter les soutiens transparents et responsables partout dans le monde."
+     data-en="SOLIDARITY HUB is an international solidarity project designed to facilitate transparent and responsible support worldwide."
+     data-de="SOLIDARITY HUB ist ein internationales Solidaritätsprojekt zur Förderung transparenter und verantwortungsvoller Unterstützung weltweit."
+     data-ar="سوليداريتي هاب مشروع تضامن دولي يهدف إلى تسهيل الدعم الشفاف والمسؤول في جميع أنحاء العالم.">
+    SOLIDARITY HUB est un projet de solidarité internationale visant à faciliter les soutiens transparents et responsables partout dans le monde.
+  </p>
+</section>
+
+<section id="support">
+  <h2 data-fr="Participez à notre mission"
+      data-en="Take part in our mission"
+      data-de="Werden Sie Teil unserer Mission"
+      data-ar="شارك في مهمتنا">Participez à notre mission</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="emoji">🤝</div>
+      <h3 data-fr="Donateurs"
+          data-en="Donors"
+          data-de="Spender"
+          data-ar="المتبرعون">Donateurs</h3>
+      <p data-fr="Soutenez des initiatives et des personnes dans le besoin partout dans le monde."
+         data-en="Support initiatives and people in need around the world."
+         data-de="Unterstützen Sie Initiativen und Menschen in Not weltweit."
+         data-ar="ادعم المبادرات والأشخاص المحتاجين في جميع أنحاء العالم.">
+        Soutenez des initiatives et des personnes dans le besoin partout dans le monde.
+      </p>
+    </div>
+
+    <div class="card" id="beneficiaries">
+      <div class="emoji">❤️</div>
+      <h3 data-fr="Bénéficiaires"
+          data-en="Beneficiaries"
+          data-de="Begünstigte"
+          data-ar="المستفيدون">Bénéficiaires</h3>
+      <p data-fr="Accédez à des possibilités de soutien adaptées à vos besoins."
+         data-en="Access support opportunities suited to your needs."
+         data-de="Erhalten Sie Zugang zu passenden Unterstützungsmöglichkeiten."
+         data-ar="احصل على فرص دعم تناسب احتياجاتك.">
+        Accédez à des possibilités de soutien adaptées à vos besoins.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🏢</div>
+      <h3 data-fr="Prestataires vérifiés"
+          data-en="Verified providers"
+          data-de="Geprüfte Dienstleister"
+          data-ar="مقدمو الخدمات المعتمدون">Prestataires vérifiés</h3>
+      <p data-fr="Proposez des services fiables et participez aux actions solidaires."
+         data-en="Offer reliable services and participate in solidarity initiatives."
+         data-de="Bieten Sie zuverlässige Dienstleistungen an und beteiligen Sie sich an Solidaritätsinitiativen."
+         data-ar="قدم خدمات موثوقة وشارك في المبادرات التضامنية.">
+        Proposez des services fiables et participez aux actions solidaires.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="process">
+  <h2 data-fr="Notre engagement de transparence"
+      data-en="Our commitment to transparency"
+      data-de="Unser Engagement für Transparenz"
+      data-ar="التزامنا بالشفافية">Notre engagement de transparence</h2>
+
+  <div class="notice">
+    <h3 data-fr="Un soutien direct et responsable"
+        data-en="Direct and responsible support"
+        data-de="Direkte und verantwortungsvolle Unterstützung"
+        data-ar="دعم مباشر ومسؤول">Un soutien direct et responsable</h3>
+
+    <p data-fr="Notre modèle privilégie les paiements directs aux bénéficiaires ou aux prestataires de services vérifiés, selon les règles et les contrôles de la plateforme."
+       data-en="Our model prioritizes direct payments to beneficiaries or verified service providers, subject to platform rules and checks."
+       data-de="Unser Modell bevorzugt direkte Zahlungen an Begünstigte oder geprüfte Dienstleister, vorbehaltlich der Plattformregeln und Kontrollen."
+       data-ar="يعطي نموذجنا الأولوية للمدفوعات المباشرة للمستفيدين أو لمقدمي الخدمات المعتمدين، وفقاً لقواعد المنصة وإجراءات التحقق.">
+      Notre modèle privilégie les paiements directs aux bénéficiaires ou aux prestataires de services vérifiés, selon les règles et les contrôles de la plateforme.
+    </p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 data-fr="Rejoignez SOLIDARITY HUB"
+      data-en="Join SOLIDARITY HUB"
+      data-de="Werden Sie Teil von SOLIDARITY HUB"
+      data-ar="انضم إلى سوليداريتي هاب">Rejoignez SOLIDARITY HUB</h2>
+
+  <p class="intro"
+     data-fr="Ensemble, faisons de la solidarité une force internationale."
+     data-en="Together, let's make solidarity an international force."
+     data-de="Gemeinsam machen wir Solidarität zu einer internationalen Kraft."
+     data-ar="معاً نجعل التضامن قوة دولية.">
+    Ensemble, faisons de la solidarité une force internationale.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  <div class="logo">SOLIDARITY <span>HUB</span></div>
+  <p>International Solidarity Foundation</p>
+  <p>© 2026 SOLIDARITY HUB - All rights reserved.</p>
+  <p data-fr="Solidarité • Transparence • Humanité"
+     data-en="Solidarity • Transparency • Humanity"
+     data-de="Solidarität • Transparenz • Menschlichkeit"
+     data-ar="التضامن • الشفافية • الإنسانية">
+    Solidarité • Transparence • Humanité
+  </p>
+</footer>
+
+<script>
+function changeLanguage() {
+  const lang = document.getElementById("language").value;
+
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+
+  document.querySelectorAll("[data-" + lang + "]").forEach(element => {
+    element.textContent = element.getAttribute("data-" + lang);
+  });
+}
+</script>
+
+</body>
+</html>
